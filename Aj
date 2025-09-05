@@ -1,0 +1,11 @@
+trendy-store/
+ ├─ pages/
+ │   └─ index.js        
+ ├─ public/
+ │   └─ favicon.ico     
+ ├─ styles/
+ │   └─ globals.css
+ ├─ package.json
+ ├─ tailwind.config.js
+ ├─ postcss.config.js
+ └─ next.config.js
